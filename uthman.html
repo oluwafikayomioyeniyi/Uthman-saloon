@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Uthman | Professional Electrical Engineer</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --primary: #0A84FF; /* Electric Blue */
+    --dark: #0F172A; /* Charcoal */
+    --accent: #FFC107; /* Gold */
+    --light: #F8FAFC;
+    --gray: #64748B;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;font-family:'Inter',sans-serif;}
+  body{background:var(--light);color:var(--dark);line-height:1.6;}
+  a{text-decoration:none;color:inherit;}
+  .container{max-width:1100px;margin:auto;padding:0 20px;}
+  
+  /* Header */
+  header{background:var(--dark);color:white;position:sticky;top:0;z-index:1000;}
+  nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0;}
+  .logo{width:50px;height:50px;border:2px dashed var(--primary);display:flex;align-items:center;justify-content:center;border-radius:8px;background:#1E293B;overflow:hidden;}
+  .logo img{width:100%;height:100%;object-fit:cover;border-radius:6px;}
+  nav ul{display:flex;gap:24px;list-style:none;}
+  nav ul li a{font-weight:600;color:white;transition:0.3s;}
+  nav ul li a:hover{color:var(--primary);}
+  .btn{background:var(--primary);color:white;padding:12px 20px;border-radius:8px;font-weight:700;transition:0.3s;border:none;cursor:pointer;}
+  .btn:hover{background:#0066CC;transform:translateY(-2px);}
+  .btn-accent{background:var(--accent);color:var(--dark);}
+  
+  /* Hero */
+  .hero{padding:100px 0;background:linear-gradient(120deg,var(--dark) 60%, var(--primary));color:white;text-align:center;}
+  .hero h1{font-size:3rem;font-weight:800;margin-bottom:16px;}
+  .hero p{font-size:1.2rem;color:#CBD5E1;max-width:600px;margin:0 auto 30px;}
+  
+  /* Sections */
+  section{padding:80px 0;}
+  .section-title{text-align:center;font-size:2.2rem;font-weight:800;margin-bottom:12px;}
+  .section-sub{text-align:center;color:var(--gray);margin-bottom:50px;}
+  
+  /* About */
+  .about{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;}
+  .about img{width:100%;border-radius:16px;box-shadow:0 10px 30px rgba(0,0,0,0.1);}
+  
+  /* Services */
+  .services{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:24px;}
+  .card{background:white;padding:30px;border-radius:16px;box-shadow:0 4px 20px rgba(0,0,0,0.05);border-top:4px solid var(--primary);}
+  .card h3{margin-bottom:10px;color:var(--primary);}
+  
+  /* Gallery */
+  .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;}
+  .gallery-item{aspect-ratio:4/3;background:#E2E8F0;border-radius:12px;overflow:hidden;}
+  .gallery-item img{width:100%;height:100%;object-fit:cover;}
+  
+  /* Booking */
+  .booking{background:var(--dark);color:white;border-radius:20px;padding:50px;}
+  .booking form{display:grid;gap:16px;max-width:600px;margin:auto;}
+  .booking input,.booking textarea{padding:14px;border-radius:8px;border:none;font-size:1rem;}
+  
+  /* Footer */
+  footer{background:#020617;color:white;text-align:center;padding:30px 0;}
+  
+  @media(max-width:768px){
+    .about{grid-template-columns:1fr;}
+    .hero h1{font-size:2.2rem;}
+    nav ul{display:none;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <nav>
+      <div class="logo">
+        <!-- LOGO: Uthman1.jpg -->
+        <img src="Uthman1.jpeg" alt="Uthman Logo">
+      </div>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#gallery">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#contact" class="btn">Book Now</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <h1>Uthman</h1>
+    <p>Professional Electrical Engineer | Power Systems, Installations, Automation & Maintenance</p>
+    <a href="#contact" class="btn btn-accent">Get A Quote on WhatsApp</a>
+  </div>
+</section>
+
+<section id="about" class="container">
+  <h2 class="section-title">About Me</h2>
+  <p class="section-sub">Delivering safe, reliable, and efficient electrical solutions</p>
+  <div class="about">
+    <div>
+      <h3>Hi, I'm Uthman</h3>
+      <p>I’m a professional Electrical Engineer with experience in residential, commercial, and industrial electrical systems. I specialize in power distribution, solar installations, panel wiring, automation, and preventive maintenance. 
+      <br><br>My goal is simple: deliver projects that are safe, code-compliant, and built to last.</p>
+    </div>
+    <!-- ABOUT IMAGE: uthman2.jpg -->
+    <div>
+      <img src="uthman2.jpeg" alt="Uthman professional photo">
+    </div>
+  </div>
+</section>
+
+<section id="services" style="background:white;">
+  <div class="container">
+    <h2 class="section-title">My Services</h2>
+    <p class="section-sub">End-to-end electrical engineering solutions</p>
+    <div class="services">
+      <div class="card"><h3>Power Systems</h3><p>Design and installation of power distribution, load analysis, and energy optimization.</p></div>
+      <div class="card"><h3>Residential & Commercial Wiring</h3><p>Complete wiring, rewiring, panel upgrades, and safety inspections.</p></div>
+      <div class="card"><h3>Solar & Renewable</h3><p>Off-grid and grid-tied solar system design, installation, and maintenance.</p></div>
+      <div class="card"><h3>Automation & Control</h3><p>PLC programming, smart home systems, and industrial control panels.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="gallery" class="container">
+  <h2 class="section-title">Recent Projects</h2>
+  <p class="section-sub">A look at my work</p>
+  <div class="gallery">
+    <!-- IMAGE 2 -->
+    <div class="gallery-item"><img src="uthman3.jpeg" alt="Project 1"></div>
+    <!-- IMAGE 3 -->
+    <div class="gallery-item"><img src="uthman4.jpeg" alt="Project 2"></div>
+    <!-- IMAGE 4 -->
+    <div class="gallery-item"><img src="uthman5.jpeg" alt="Project 3"></div>
+    <!-- IMAGE 5 -->
+    <div class="gallery-item"><img src="uthman6.jpeg" alt="Project 4"></div>
+    <!-- EXTRA PROJECT IMAGE -->
+    <div class="gallery-item"><img src="uthman1.jpeg" alt="Project 5"></div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container">
+    <div class="booking">
+      <h2 class="section-title" style="color:white;">Book a Consultation</h2>
+      <p class="section-sub" style="color:#CBD5E1;">Fill this and it will send directly to my WhatsApp</p>
+      <form id="whatsappForm">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="text" id="service" placeholder="Service Needed e.g. House Wiring, Solar" required>
+        <input type="text" id="location" placeholder="Your Location" required>
+        <textarea id="message" rows="4" placeholder="Tell me about your project" required></textarea>
+        <button type="submit" class="btn btn-accent">Send to WhatsApp</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p>© 2026 Uthman | Professional Electrical Engineer | Ilorin, Nigeria</p>
+  </div>
+</footer>
+
+<script>
+  // CONNECT FORM TO WHATSAPP
+  document.getElementById('whatsappForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    
+    // IMPORTANT: Replace with your WhatsApp number in international format. No + or spaces. 
+    // Example for Nigeria: 2348012345678
+    const phoneNumber = "2348122946481"; 
+    
+    const name = document.getElementById('name').value;
+    const service = document.getElementById('service').value;
+    const location = document.getElementById('location').value;
+    const message = document.getElementById('message').value;
+    
+    const text = `Hello Uthman, my name is ${name}.%0A%0A*Service Needed:* ${service}%0A*Location:* ${location}%0A*Message:* ${message}`;
+    
+    const url = `https://wa.me/${phoneNumber}?text=${text}`;
+    window.open(url, '_blank');
+  });
+</script>
+
+</body>
+</html>
